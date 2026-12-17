@@ -1,0 +1,3 @@
+# Review copy for the gym. The real site is https://hardcorefitnesswg.com/
+User-agent: *
+Disallow: /
